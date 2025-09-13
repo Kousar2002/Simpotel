@@ -52,8 +52,9 @@ header {
   align-items: center;
   height:100vh;
   border:"1px solid black";
+  background: linear-gradient(to right, #fffbc4, #f9b8d0, #f6b5f7);
 
-  background: linear-gradient(to right, #fdfbfb, #fbc2eb);
+  /* background: linear-gradient(to right, #fdfbfb, #fbc2eb); */
 }
 
 .hero-text {
@@ -99,7 +100,8 @@ header {
   margin-top: 3%;
   align-items: center;
   padding: 50px;
-  background: linear-gradient(to right, #f27ed1, #a6c1ee);
+  background: linear-gradient(to right, #fffbc4, #f9b8d0, #f6b5f7);
+  /* background: linear-gradient(to right, #f27ed1, #a6c1ee); */
 }
 
 .second-images {
